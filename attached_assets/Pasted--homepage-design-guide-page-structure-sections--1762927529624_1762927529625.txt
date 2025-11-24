@@ -1,0 +1,690 @@
+{
+  "homepage_design_guide": {
+    "page_structure": {
+      "sections": [
+        {
+          "section_name": "Navigation Header",
+          "order": 1,
+          "description": "Sticky top header with logo, search, and navigation",
+          "components": [
+            {
+              "component": "Logo",
+              "position": "Left",
+              "style": "Pakistan ki identity ke saath - green/gold colors",
+              "size": "height: 50px"
+            },
+            {
+              "component": "Search Bar",
+              "position": "Center (60% width)",
+              "placeholder": "Search products, categories, or manufacturers...",
+              "features": ["Auto-suggestions", "Category dropdown inside search", "Search icon button"],
+              "style": {
+                "background": "White",
+                "border": "2px solid #E5E7EB",
+                "border_radius": "12px",
+                "padding": "12px 20px",
+                "box_shadow": "0 2px 8px rgba(0,0,0,0.05)",
+                "focus_effect": "border-color: #0D4C3E, box-shadow: 0 0 0 3px rgba(13,76,62,0.1)"
+              }
+            },
+            {
+              "component": "Right Actions",
+              "items": [
+                {
+                  "name": "Language Toggle",
+                  "options": ["English", "اردو"],
+                  "style": "Dropdown with flags"
+                },
+                {
+                  "name": "Become a Seller Button",
+                  "style": {
+                    "background": "linear-gradient(135deg, #F89C1C 0%, #E67E00 100%)",
+                    "color": "white",
+                    "padding": "10px 24px",
+                    "border_radius": "8px",
+                    "font_weight": "600",
+                    "hover_effect": "transform: translateY(-2px), box-shadow: 0 6px 20px rgba(248,156,28,0.4)"
+                  }
+                },
+                {
+                  "name": "Sign In Button",
+                  "style": {
+                    "background": "transparent",
+                    "color": "#0D4C3E",
+                    "border": "2px solid #0D4C3E",
+                    "padding": "10px 24px",
+                    "border_radius": "8px",
+                    "font_weight": "600",
+                    "hover_effect": "background: #0D4C3E, color: white"
+                  }
+                }
+              ]
+            }
+          ],
+          "styling": {
+            "background": "white",
+            "height": "80px",
+            "box_shadow": "0 2px 12px rgba(0,0,0,0.08)",
+            "position": "sticky",
+            "z_index": "1000",
+            "padding": "0 5%"
+          }
+        },
+        {
+          "section_name": "Hero Section",
+          "order": 2,
+          "description": "Main banner with call-to-action",
+          "layout": "Two columns - 50% text, 50% image/illustration",
+          "content": {
+            "left_column": {
+              "heading": {
+                "text": "Pakistan's Largest B2B Marketplace",
+                "urdu_text": "پاکستان کی سب سے بڑی B2B مارکیٹ پلیس",
+                "style": {
+                  "font_size": "56px",
+                  "font_weight": "800",
+                  "line_height": "1.2",
+                  "color": "#1F2937",
+                  "margin_bottom": "20px"
+                }
+              },
+              "subheading": {
+                "text": "Connect directly with verified manufacturers. Buy wholesale at factory prices.",
+                "urdu_text": "براہ راست مینوفیکچررز سے رابطہ کریں۔ فیکٹری قیمتوں پر تھوک خریداری کریں۔",
+                "style": {
+                  "font_size": "20px",
+                  "color": "#6B7280",
+                  "margin_bottom": "40px",
+                  "line_height": "1.6"
+                }
+              },
+              "cta_buttons": [
+                {
+                  "text": "Browse Products",
+                  "style": {
+                    "background": "linear-gradient(135deg, #0D4C3E 0%, #0A3D32 100%)",
+                    "color": "white",
+                    "padding": "16px 40px",
+                    "font_size": "18px",
+                    "border_radius": "12px",
+                    "font_weight": "600",
+                    "margin_right": "16px",
+                    "box_shadow": "0 8px 24px rgba(13,76,62,0.3)",
+                    "hover_effect": "transform: translateY(-3px), box-shadow: 0 12px 32px rgba(13,76,62,0.4)"
+                  }
+                },
+                {
+                  "text": "Request Quote",
+                  "style": {
+                    "background": "white",
+                    "color": "#0D4C3E",
+                    "border": "2px solid #0D4C3E",
+                    "padding": "16px 40px",
+                    "font_size": "18px",
+                    "border_radius": "12px",
+                    "font_weight": "600",
+                    "hover_effect": "background: #F9FAFB"
+                  }
+                }
+              ],
+              "trust_indicators": {
+                "items": [
+                  "1000+ Verified Manufacturers",
+                  "500,000+ Products",
+                  "Trusted by 10,000+ Retailers"
+                ],
+                "style": {
+                  "display": "flex",
+                  "gap": "30px",
+                  "margin_top": "40px",
+                  "font_size": "14px",
+                  "color": "#6B7280",
+                  "icons": "Checkmark icons in green"
+                }
+              }
+            },
+            "right_column": {
+              "content": "Modern illustration ya high-quality image - delivery trucks, warehouse, happy shopkeeper",
+              "style": {
+                "max_width": "100%",
+                "animation": "Subtle floating animation"
+              }
+            }
+          },
+          "styling": {
+            "background": "linear-gradient(135deg, #F0FDF4 0%, #ECFDF5 100%)",
+            "padding": "100px 5% 80px 5%",
+            "min_height": "600px"
+          }
+        },
+        {
+          "section_name": "Featured Categories",
+          "order": 3,
+          "description": "Popular product categories with icons",
+          "content": {
+            "heading": "Shop by Category",
+            "subheading": "Browse thousands of products from top manufacturers",
+            "categories": [
+              {
+                "name": "Electronics & Appliances",
+                "icon": "📱",
+                "products_count": "50,000+",
+                "image": "Category representative image"
+              },
+              {
+                "name": "Textiles & Garments",
+                "icon": "👕",
+                "products_count": "80,000+",
+                "image": "Category representative image"
+              },
+              {
+                "name": "Food & Beverages",
+                "icon": "🍽️",
+                "products_count": "30,000+",
+                "image": "Category representative image"
+              },
+              {
+                "name": "Construction Materials",
+                "icon": "🏗️",
+                "products_count": "40,000+",
+                "image": "Category representative image"
+              },
+              {
+                "name": "FMCG & Groceries",
+                "icon": "🛒",
+                "products_count": "60,000+",
+                "image": "Category representative image"
+              },
+              {
+                "name": "Cosmetics & Beauty",
+                "icon": "💄",
+                "products_count": "25,000+",
+                "image": "Category representative image"
+              },
+              {
+                "name": "Furniture & Home",
+                "icon": "🛋️",
+                "products_count": "35,000+",
+                "image": "Category representative image"
+              },
+              {
+                "name": "Sports & Fitness",
+                "icon": "⚽",
+                "products_count": "15,000+",
+                "image": "Category representative image"
+              }
+            ],
+            "card_design": {
+              "layout": "Grid - 4 columns on desktop, 2 on tablet, 1 on mobile",
+              "card_style": {
+                "background": "white",
+                "border_radius": "16px",
+                "padding": "30px",
+                "box_shadow": "0 4px 16px rgba(0,0,0,0.08)",
+                "hover_effect": "transform: translateY(-8px), box-shadow: 0 12px 32px rgba(0,0,0,0.12)",
+                "transition": "all 0.3s ease",
+                "cursor": "pointer"
+              },
+              "icon_style": {
+                "font_size": "48px",
+                "margin_bottom": "16px"
+              },
+              "title_style": {
+                "font_size": "18px",
+                "font_weight": "600",
+                "color": "#1F2937",
+                "margin_bottom": "8px"
+              },
+              "count_style": {
+                "font_size": "14px",
+                "color": "#6B7280"
+              }
+            }
+          },
+          "styling": {
+            "background": "white",
+            "padding": "80px 5%"
+          }
+        },
+        {
+          "section_name": "How It Works",
+          "order": 4,
+          "description": "3-step process explanation",
+          "content": {
+            "heading": "Start Buying in 3 Simple Steps",
+            "steps": [
+              {
+                "step_number": "01",
+                "icon": "🔍",
+                "title": "Browse & Search",
+                "description": "Find products from verified manufacturers across Pakistan",
+                "style": {
+                  "number_style": {
+                    "font_size": "72px",
+                    "font_weight": "800",
+                    "color": "#F0FDF4",
+                    "position": "absolute",
+                    "top": "-20px",
+                    "left": "20px",
+                    "z_index": "0"
+                  }
+                }
+              },
+              {
+                "step_number": "02",
+                "icon": "💬",
+                "title": "Request Quote",
+                "description": "Get competitive prices directly from manufacturers",
+                "style": "Same as step 1"
+              },
+              {
+                "step_number": "03",
+                "icon": "✅",
+                "title": "Order & Receive",
+                "description": "Place bulk orders and get delivered to your shop",
+                "style": "Same as step 1"
+              }
+            ],
+            "card_design": {
+              "layout": "3 columns, horizontal cards",
+              "card_style": {
+                "background": "white",
+                "border": "2px solid #E5E7EB",
+                "border_radius": "20px",
+                "padding": "40px",
+                "position": "relative",
+                "overflow": "hidden",
+                "min_height": "250px"
+              },
+              "arrow_between_cards": "Right arrow icon showing flow"
+            }
+          },
+          "styling": {
+            "background": "linear-gradient(180deg, #F9FAFB 0%, white 100%)",
+            "padding": "80px 5%"
+          }
+        },
+        {
+          "section_name": "Featured Manufacturers",
+          "order": 5,
+          "description": "Trusted verified manufacturers showcase",
+          "content": {
+            "heading": "Trusted by Leading Manufacturers",
+            "subheading": "Join thousands of verified suppliers growing their business",
+            "manufacturers": [
+              {
+                "company_logo": "Logo image",
+                "company_name": "Example Industries Pvt Ltd",
+                "location": "Karachi, Sindh",
+                "products": "Electronics",
+                "rating": "4.8",
+                "badge": "Verified",
+                "total_products": "250+"
+              }
+            ],
+            "card_design": {
+              "layout": "Horizontal scrollable slider - 4 visible at a time",
+              "card_style": {
+                "background": "white",
+                "border": "1px solid #E5E7EB",
+                "border_radius": "16px",
+                "padding": "24px",
+                "text_align": "center",
+                "min_width": "280px",
+                "hover_effect": "border-color: #0D4C3E, box-shadow: 0 8px 24px rgba(13,76,62,0.15)"
+              },
+              "logo_style": {
+                "width": "100px",
+                "height": "100px",
+                "border_radius": "12px",
+                "object_fit": "contain",
+                "margin": "0 auto 16px"
+              },
+              "badge_style": {
+                "background": "#0D4C3E",
+                "color": "white",
+                "padding": "4px 12px",
+                "border_radius": "20px",
+                "font_size": "12px",
+                "display": "inline-block"
+              }
+            }
+          },
+          "styling": {
+            "background": "white",
+            "padding": "80px 5%"
+          }
+        },
+        {
+          "section_name": "Why Choose Us",
+          "order": 6,
+          "description": "Key benefits and features",
+          "content": {
+            "heading": "Why Shop Owners Trust Us",
+            "features": [
+              {
+                "icon": "✓",
+                "title": "Verified Manufacturers",
+                "description": "Every supplier is thoroughly verified with business documents"
+              },
+              {
+                "icon": "💰",
+                "title": "Factory Direct Prices",
+                "description": "Cut middlemen costs and buy at wholesale prices"
+              },
+              {
+                "icon": "🚚",
+                "title": "Reliable Delivery",
+                "description": "Track your orders from factory to your shop"
+              },
+              {
+                "icon": "🔒",
+                "title": "Secure Payments",
+                "description": "Multiple payment options with buyer protection"
+              },
+              {
+                "icon": "📞",
+                "title": "24/7 Support",
+                "description": "Dedicated support team via phone, WhatsApp, and chat"
+              },
+              {
+                "icon": "⭐",
+                "title": "Quality Guarantee",
+                "description": "Return and refund policy for damaged products"
+              }
+            ],
+            "card_design": {
+              "layout": "3 columns grid",
+              "card_style": {
+                "background": "linear-gradient(135deg, #F9FAFB 0%, white 100%)",
+                "border_radius": "16px",
+                "padding": "32px",
+                "text_align": "center",
+                "border": "1px solid #E5E7EB"
+              },
+              "icon_style": {
+                "width": "64px",
+                "height": "64px",
+                "background": "linear-gradient(135deg, #0D4C3E 0%, #0A3D32 100%)",
+                "border_radius": "50%",
+                "display": "flex",
+                "align_items": "center",
+                "justify_content": "center",
+                "color": "white",
+                "font_size": "32px",
+                "margin": "0 auto 20px"
+              }
+            }
+          },
+          "styling": {
+            "background": "white",
+            "padding": "80px 5%"
+          }
+        },
+        {
+          "section_name": "Stats Counter",
+          "order": 7,
+          "description": "Impressive numbers with animations",
+          "content": {
+            "stats": [
+              {
+                "number": "1000+",
+                "label": "Verified Manufacturers",
+                "icon": "🏭"
+              },
+              {
+                "number": "500K+",
+                "label": "Products Available",
+                "icon": "📦"
+              },
+              {
+                "number": "10K+",
+                "label": "Happy Retailers",
+                "icon": "🛍️"
+              },
+              {
+                "number": "50+",
+                "label": "Cities Covered",
+                "icon": "🌍"
+              }
+            ],
+            "design": {
+              "layout": "4 columns",
+              "animation": "Counter animation on scroll into view",
+              "number_style": {
+                "font_size": "48px",
+                "font_weight": "800",
+                "color": "white",
+                "margin_bottom": "8px"
+              },
+              "label_style": {
+                "font_size": "16px",
+                "color": "rgba(255,255,255,0.9)"
+              }
+            }
+          },
+          "styling": {
+            "background": "linear-gradient(135deg, #0D4C3E 0%, #0A3D32 100%)",
+            "padding": "60px 5%",
+            "text_align": "center"
+          }
+        },
+        {
+          "section_name": "Testimonials",
+          "order": 8,
+          "description": "Customer reviews and success stories",
+          "content": {
+            "heading": "What Our Retailers Say",
+            "testimonials": [
+              {
+                "quote": "This platform has revolutionized how I source products for my shop. Direct manufacturer contact saves me 30% on costs!",
+                "name": "Ahmed Hassan",
+                "business": "General Store Owner",
+                "location": "Lahore",
+                "rating": 5,
+                "avatar": "Profile picture"
+              },
+              {
+                "quote": "Best B2B platform in Pakistan. Quality products, timely delivery, and excellent customer support.",
+                "name": "Fatima Khan",
+                "business": "Boutique Owner",
+                "location": "Islamabad",
+                "rating": 5,
+                "avatar": "Profile picture"
+              },
+              {
+                "quote": "I can now compete with bigger stores because I get the same wholesale prices as them!",
+                "name": "Bilal Akram",
+                "business": "Electronics Shop",
+                "location": "Karachi",
+                "rating": 5,
+                "avatar": "Profile picture"
+              }
+            ],
+            "card_design": {
+              "layout": "Horizontal slider - 3 visible",
+              "card_style": {
+                "background": "white",
+                "border_radius": "20px",
+                "padding": "40px",
+                "box_shadow": "0 8px 24px rgba(0,0,0,0.1)",
+                "min_width": "350px"
+              },
+              "quote_style": {
+                "font_size": "16px",
+                "line_height": "1.8",
+                "color": "#4B5563",
+                "font_style": "italic",
+                "margin_bottom": "24px"
+              },
+              "avatar_style": {
+                "width": "60px",
+                "height": "60px",
+                "border_radius": "50%",
+                "border": "3px solid #0D4C3E"
+              },
+              "stars_style": {
+                "color": "#F59E0B",
+                "font_size": "18px"
+              }
+            }
+          },
+          "styling": {
+            "background": "#F9FAFB",
+            "padding": "80px 5%"
+          }
+        },
+        {
+          "section_name": "CTA Section",
+          "order": 9,
+          "description": "Final call-to-action before footer",
+          "content": {
+            "heading": "Ready to Grow Your Business?",
+            "subheading": "Join thousands of retailers buying smarter with direct manufacturer access",
+            "buttons": [
+              {
+                "text": "Start Shopping Now",
+                "style": {
+                  "background": "white",
+                  "color": "#0D4C3E",
+                  "padding": "18px 48px",
+                  "font_size": "18px",
+                  "border_radius": "12px",
+                  "font_weight": "600",
+                  "margin_right": "16px",
+                  "box_shadow": "0 8px 24px rgba(255,255,255,0.2)"
+                }
+              },
+              {
+                "text": "Register as Manufacturer",
+                "style": {
+                  "background": "transparent",
+                  "color": "white",
+                  "border": "2px solid white",
+                  "padding": "18px 48px",
+                  "font_size": "18px",
+                  "border_radius": "12px",
+                  "font_weight": "600"
+                }
+              }
+            ]
+          },
+          "styling": {
+            "background": "linear-gradient(135deg, #0D4C3E 0%, #0A3D32 100%)",
+            "padding": "100px 5%",
+            "text_align": "center",
+            "color": "white"
+          }
+        },
+        {
+          "section_name": "Footer",
+          "order": 10,
+          "description": "Comprehensive footer with links",
+          "content": {
+            "columns": [
+              {
+                "title": "Company",
+                "links": ["About Us", "Contact", "Careers", "Press"]
+              },
+              {
+                "title": "For Buyers",
+                "links": ["How to Buy", "Request Quote", "Track Order", "Payment Methods"]
+              },
+              {
+                "title": "For Sellers",
+                "links": ["Become a Seller", "Seller Dashboard", "Success Stories", "Pricing"]
+              },
+              {
+                "title": "Support",
+                "links": ["Help Center", "Terms & Conditions", "Privacy Policy", "Returns"]
+              }
+            ],
+            "bottom_section": {
+              "social_icons": ["Facebook", "Instagram", "LinkedIn", "WhatsApp"],
+              "payment_methods": ["Bank Transfer", "COD", "JazzCash", "EasyPaisa"],
+              "copyright": "© 2025 YourMarketplace. All rights reserved."
+            }
+          },
+          "styling": {
+            "background": "#1F2937",
+            "color": "white",
+            "padding": "60px 5% 30px 5%"
+          }
+        }
+      ]
+    },
+    "global_styling": {
+      "color_palette": {
+        "primary": "#0D4C3E",
+        "primary_dark": "#0A3D32",
+        "primary_light": "#F0FDF4",
+        "secondary": "#F89C1C",
+        "secondary_dark": "#E67E00",
+        "accent": "#10B981",
+        "text_primary": "#1F2937",
+        "text_secondary": "#6B7280",
+        "text_light": "#9CA3AF",
+        "background": "#FFFFFF",
+        "background_light": "#F9FAFB",
+        "border": "#E5E7EB",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      },
+      "typography": {
+        "font_family_english": "Inter, system-ui, sans-serif",
+        "font_family_urdu": "Jameel Noori Nastaleeq, Noto Nastaliq Urdu",
+        "headings": {
+          "h1": "56px / 800 weight",
+          "h2": "48px / 700 weight",
+          "h3": "36px / 700 weight",
+          "h4": "24px / 600 weight"
+        },
+        "body": "16px / 400 weight / 1.6 line-height"
+      },
+      "spacing": {
+        "section_padding": "80px vertical, 5% horizontal",
+        "container_max_width": "1400px",
+        "grid_gap": "24px"
+      },
+      "effects": {
+        "box_shadow_sm": "0 2px 8px rgba(0,0,0,0.05)",
+        "box_shadow_md": "0 4px 16px rgba(0,0,0,0.08)",
+        "box_shadow_lg": "0 8px 24px rgba(0,0,0,0.12)",
+        "border_radius_sm": "8px",
+        "border_radius_md": "12px",
+        "border_radius_lg": "16px",
+        "transition": "all 0.3s ease"
+      },
+      "responsive_breakpoints": {
+        "mobile": "320px - 767px",
+        "tablet": "768px - 1023px",
+        "desktop": "1024px+"
+      }
+    },
+    "animations": {
+      "hover_effects": {
+        "buttons": "translateY(-2px) + shadow increase",
+        "cards": "translateY(-8px) + shadow increase",
+        "links": "color change + underline"
+      },
+      "scroll_animations": {
+        "fade_in": "Elements fade in on scroll",
+        "slide_up": "Elements slide up on scroll",
+        "counter_animation": "Numbers count up on view"
+      }
+    },
+    "accessibility": {
+      "contrast_ratio": "WCAG AA compliant (4.5:1 minimum)",
+      "focus_states": "Clear focus indicators on all interactive elements",
+      "alt_texts": "All images have descriptive alt text",
+      "keyboard_navigation": "Full keyboard support"
+    },
+    "performance": {
+      "image_optimization": "WebP format with fallbacks, lazy loading",
+      "font_loading": "Font-display: swap for web fonts",
+      "code_splitting": "Load components as needed",
+      "minification": "CSS and JS minified for production"
+    }
+  }
+}
